@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="WellnessCoachV4_0_EliKrouse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" alpha="0.5" contentMode="scaleAspectFit" image="GymClipart" translatesAutoresizingMaskIntoConstraints="NO" id="123-DS-df0">
+                                <rect key="frame" x="-26" y="261" width="447" height="515"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="123-DS-df0" secondAttribute="height" multiplier="447:515" id="4GL-ii-JuI"/>
+                                    <constraint firstAttribute="width" constant="447" id="AyD-Jk-STo"/>
+                                    <constraint firstAttribute="height" constant="515" id="tHX-5F-BUN"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Wellness Coach" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="y5Z-GB-uVT">
+                                <rect key="frame" x="111" y="98" width="173" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="y5Z-GB-uVT" secondAttribute="height" multiplier="173:30" id="e7D-Hc-oAm"/>
+                                    <constraint firstAttribute="width" constant="173" id="eJE-wr-2MV"/>
+                                    <constraint firstAttribute="height" constant="30" id="xm6-Ex-jNh"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="u3T-QX-Xeb">
+                                <rect key="frame" x="33" y="162" width="327" height="119"/>
+                                <subviews>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Ox-WG-DgR">
+                                        <rect key="frame" x="0.0" y="0.0" width="327" height="119"/>
+                                        <color key="backgroundColor" systemColor="systemMintColor"/>
+                                        <string key="text">Calories Today
+Goal:
+</string>
+                                        <color key="textColor" systemColor="labelColor"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="u3T-QX-Xeb" secondAttribute="height" multiplier="327:119" id="X7q-Xd-FuA"/>
+                                    <constraint firstAttribute="height" constant="119" id="sdH-ER-SH1"/>
+                                    <constraint firstAttribute="width" constant="327" id="ya0-wh-3UF"/>
+                                </constraints>
+                            </stackView>
+                            <stackView opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="9FQ-Xh-fJF">
+                                <rect key="frame" x="33" y="299" width="327" height="119"/>
+                                <subviews>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" selectable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qG3-fE-X65">
+                                        <rect key="frame" x="0.0" y="0.0" width="327" height="119"/>
+                                        <color key="backgroundColor" systemColor="systemTealColor"/>
+                                        <string key="text">Steps Today
+Goal:
+</string>
+                                        <color key="textColor" systemColor="labelColor"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="327" id="Wrv-4u-1QS"/>
+                                    <constraint firstAttribute="width" secondItem="9FQ-Xh-fJF" secondAttribute="height" multiplier="327:119" id="fLH-fV-kIa"/>
+                                    <constraint firstAttribute="height" constant="119" id="pd9-nP-hKe"/>
+                                </constraints>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sNv-nw-y4e">
+                                <rect key="frame" x="33" y="583" width="327" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="327" id="63y-jE-qT9"/>
+                                    <constraint firstAttribute="height" constant="50" id="Mxl-Ex-D0z"/>
+                                    <constraint firstAttribute="width" secondItem="sNv-nw-y4e" secondAttribute="height" multiplier="327:50" id="ldi-vX-16u"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Meal Planner"/>
+                                <connections>
+                                    <segue destination="LY3-VU-9mm" kind="show" id="C55-Dc-dL4"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jca-pA-xIZ">
+                                <rect key="frame" x="33" y="667" width="327" height="51"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="jca-pA-xIZ" secondAttribute="height" multiplier="109:17" id="OGK-19-NQi"/>
+                                    <constraint firstAttribute="width" constant="327" id="uHz-qL-CRN"/>
+                                    <constraint firstAttribute="height" constant="51" id="veI-Za-fWH"/>
+                                </constraints>
+                                <color key="tintColor" systemColor="systemPurpleColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Workout Schedule"/>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="123-DS-df0" firstAttribute="top" secondItem="y5Z-GB-uVT" secondAttribute="bottom" constant="133" id="0Hd-Rt-igR"/>
+                            <constraint firstItem="y5Z-GB-uVT" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="98" id="27E-pf-DmD"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="123-DS-df0" secondAttribute="bottom" constant="8" id="5J6-XT-17b"/>
+                            <constraint firstItem="jca-pA-xIZ" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="33" id="9D6-JX-0m8"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="jca-pA-xIZ" secondAttribute="trailing" constant="33" id="Bmm-WT-t4g"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="u3T-QX-Xeb" secondAttribute="trailing" constant="33" id="C4b-Io-oWY"/>
+                            <constraint firstItem="jca-pA-xIZ" firstAttribute="top" secondItem="sNv-nw-y4e" secondAttribute="bottom" constant="34" id="FuQ-Dz-sWY"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="jca-pA-xIZ" secondAttribute="bottom" constant="66" id="GxK-SA-PGX"/>
+                            <constraint firstItem="u3T-QX-Xeb" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="33" id="Hoj-5T-Jto"/>
+                            <constraint firstItem="sNv-nw-y4e" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="33" id="IBY-J4-nR6"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="9FQ-Xh-fJF" secondAttribute="trailing" constant="33" id="LQ6-82-X2w"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="9FQ-Xh-fJF" secondAttribute="bottom" constant="366" id="NPY-OZ-SQ2"/>
+                            <constraint firstItem="y5Z-GB-uVT" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="111" id="SXz-pL-nYn"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="sNv-nw-y4e" secondAttribute="trailing" constant="33" id="dn8-OL-sNJ"/>
+                            <constraint firstItem="u3T-QX-Xeb" firstAttribute="top" secondItem="y5Z-GB-uVT" secondAttribute="bottom" constant="34" id="e4B-z4-5jq"/>
+                            <constraint firstItem="9FQ-Xh-fJF" firstAttribute="top" secondItem="u3T-QX-Xeb" secondAttribute="bottom" constant="18" id="fBT-iQ-XAB"/>
+                            <constraint firstItem="123-DS-df0" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="-26" id="jwq-hQ-9BF"/>
+                            <constraint firstItem="jca-pA-xIZ" firstAttribute="top" secondItem="sNv-nw-y4e" secondAttribute="bottom" constant="34" id="pBe-D1-JfW"/>
+                            <constraint firstItem="sNv-nw-y4e" firstAttribute="top" secondItem="9FQ-Xh-fJF" secondAttribute="bottom" constant="165" id="qpA-br-gQa"/>
+                            <constraint firstItem="u3T-QX-Xeb" firstAttribute="top" secondItem="y5Z-GB-uVT" secondAttribute="bottom" constant="34" id="vb0-1U-XDG"/>
+                            <constraint firstAttribute="trailing" secondItem="123-DS-df0" secondAttribute="trailing" constant="-28" id="wTn-Kn-jYI"/>
+                            <constraint firstItem="9FQ-Xh-fJF" firstAttribute="top" secondItem="u3T-QX-Xeb" secondAttribute="bottom" constant="18" id="wYS-cX-COT"/>
+                            <constraint firstItem="9FQ-Xh-fJF" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="33" id="xcz-og-mUI"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="y5Z-GB-uVT" secondAttribute="trailing" constant="109" id="yxC-a2-dXb"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="113.74045801526717" y="-27.464788732394368"/>
+        </scene>
+        <!--Meal Planner-->
+        <scene sceneID="hne-Th-P9j">
+            <objects>
+                <viewController title="Meal Planner" id="LY3-VU-9mm" customClass="ViewController" customModule="WellnessCoachV4_0_EliKrouse" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Eev-0J-YVW">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="q9Y-gh-tci"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="GNd-SP-Tke"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ZQb-O8-J2f" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="824" y="-27"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="GymClipart" width="612" height="612"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemMintColor">
+            <color red="0.0" green="0.7803921568627451" blue="0.74509803921568629" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPurpleColor">
+            <color red="0.68627450980392157" green="0.32156862745098042" blue="0.87058823529411766" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemTealColor">
+            <color red="0.18823529411764706" green="0.69019607843137254" blue="0.7803921568627451" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
